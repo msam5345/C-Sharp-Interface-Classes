@@ -1,0 +1,14 @@
+C:\Users\asp\Desktop\Interface Classes\Interface claases\Interface claases\bin\Debug\net9.0\Interface claases.exe
+C:\Users\asp\Desktop\Interface Classes\Interface claases\Interface claases\bin\Debug\net9.0\Interface claases.deps.json
+C:\Users\asp\Desktop\Interface Classes\Interface claases\Interface claases\bin\Debug\net9.0\Interface claases.runtimeconfig.json
+C:\Users\asp\Desktop\Interface Classes\Interface claases\Interface claases\bin\Debug\net9.0\Interface claases.dll
+C:\Users\asp\Desktop\Interface Classes\Interface claases\Interface claases\bin\Debug\net9.0\Interface claases.pdb
+C:\Users\asp\Desktop\Interface Classes\Interface claases\Interface claases\obj\Debug\net9.0\Interface claases.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asp\Desktop\Interface Classes\Interface claases\Interface claases\obj\Debug\net9.0\Interface claases.AssemblyInfoInputs.cache
+C:\Users\asp\Desktop\Interface Classes\Interface claases\Interface claases\obj\Debug\net9.0\Interface claases.AssemblyInfo.cs
+C:\Users\asp\Desktop\Interface Classes\Interface claases\Interface claases\obj\Debug\net9.0\Interface claases.csproj.CoreCompileInputs.cache
+C:\Users\asp\Desktop\Interface Classes\Interface claases\Interface claases\obj\Debug\net9.0\Interface claases.dll
+C:\Users\asp\Desktop\Interface Classes\Interface claases\Interface claases\obj\Debug\net9.0\refint\Interface claases.dll
+C:\Users\asp\Desktop\Interface Classes\Interface claases\Interface claases\obj\Debug\net9.0\Interface claases.pdb
+C:\Users\asp\Desktop\Interface Classes\Interface claases\Interface claases\obj\Debug\net9.0\Interface claases.genruntimeconfig.cache
+C:\Users\asp\Desktop\Interface Classes\Interface claases\Interface claases\obj\Debug\net9.0\ref\Interface claases.dll
